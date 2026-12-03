@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CPZ Digital — Sites, sistemas e apps Android sob medida</title>
-<meta name="description" content="Desenvolvimento de sites, sistemas web, apps Android (Play Store) e automações para pequenas e médias empresas. Peça seu orçamento. Rio de Janeiro.">
-<meta property="og:title" content="CPZ Digital — Sites, sistemas e apps Android sob medida">
-<meta property="og:description" content="Sites, sistemas web, apps Android e automações para o seu negócio. Peça seu orçamento.">
+<title>CPZ Digital — CFTV e segurança eletrônica no Rio de Janeiro</title>
+<meta name="description" content="Instalação e manutenção de câmeras de segurança (CFTV), alarme e automação no Rio de Janeiro. Também desenvolvemos sites, sistemas e apps. Peça seu orçamento.">
+<meta property="og:title" content="CPZ Digital — CFTV e segurança eletrônica no Rio de Janeiro">
+<meta property="og:description" content="Câmeras de segurança, alarme e automação. Também sites, sistemas e apps. Peça seu orçamento.">
 <meta property="og:image" content="https://cpzdigital.com.br/cpz-logo.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://cpzdigital.com.br">
@@ -280,6 +280,7 @@ section{padding:6rem 1.5rem;}
 .fluxo-desc{font-size:.78rem;color:var(--muted);line-height:1.6;}
 
 /* ── SOLUÇÕES ── */
+#cftv{position:relative;overflow:hidden;}
 #solucoes{background:var(--bg2);position:relative;overflow:hidden;}
 .solucoes-grid{
   display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
@@ -509,6 +510,7 @@ footer{background:var(--bg2);border-top:1px solid rgba(0,170,255,.06);padding:2.
 <nav>
   <a href="#" class="nav-logo">CPZ Digital</a>
   <ul class="nav-links">
+    <li><a href="#cftv">CFTV</a></li>
     <li><a href="#sobre">Sobre</a></li>
     <li><a href="#fluxo">Fluxo</a></li>
     <li><a href="#solucoes">Soluções</a></li>
@@ -523,7 +525,7 @@ footer{background:var(--bg2);border-top:1px solid rgba(0,170,255,.06);padding:2.
   </button>
 </nav>
 <div class="mobile-menu" id="mobileMenu">
-  <a href="#sobre" onclick="closeMenu()">Sobre</a>
+  <a href="#cftv" onclick="closeMenu()">CFTV</a><a href="#sobre" onclick="closeMenu()">Sobre</a>
   <a href="#fluxo" onclick="closeMenu()">Fluxo</a>
   <a href="#solucoes" onclick="closeMenu()">Soluções</a>
   <a href="#entregas" onclick="closeMenu()">Projetos</a>
@@ -539,15 +541,15 @@ footer{background:var(--bg2);border-top:1px solid rgba(0,170,255,.06);padding:2.
   <div class="hero-vignette"></div>
   <div class="hero-scan"></div>
   <div class="hero-content">
-    <div class="hero-eyebrow">Desenvolvimento de software · Rio de Janeiro</div>
-    <h1>Sites, sistemas e apps<br><span class="grad">sob medida para o seu negócio</span></h1>
+    <div class="hero-eyebrow">Segurança eletrônica · Rio de Janeiro</div>
+    <h1>Câmeras de segurança<br><span class="grad">para casa, empresa e condomínio</span></h1>
     <p class="hero-sub">
-      Sistemas web, apps Android para a Play Store, sites rápidos e automações.<br>
-      Você fala direto com quem desenvolve, do primeiro contato à entrega.
+      Projeto, instalação e manutenção de CFTV, alarme e automação.<br>
+      E também sites, sistemas e apps sob medida para o seu negócio.
     </p>
     <div class="hero-cta">
       <a href="#contato" class="btn btn-primary">Pedir orçamento →</a>
-      <a href="#entregas" class="btn btn-outline">Ver projetos</a>
+      <a href="#solucoes" class="btn btn-outline">Sites e apps</a>
     </div>
   </div>
 </section>
@@ -562,6 +564,22 @@ footer{background:var(--bg2);border-top:1px solid rgba(0,170,255,.06);padding:2.
   </div>
 </div>
 
+<!-- CFTV -->
+<section id="cftv">
+  <div class="bg-grid"></div>
+  <div class="container">
+    <div class="section-label g-fade">Nosso foco</div>
+    <h2 class="section-title g-fade">CFTV e segurança eletrônica</h2>
+    <p class="section-desc g-fade">Do projeto à instalação, com o equipamento dimensionado para o seu local.</p>
+    <div class="solucoes-grid">
+      <div class="solucao-card tilt-card g-fade"><span class="solucao-icon">📹</span><div class="solucao-titulo">Instalação de CFTV</div><div class="solucao-desc">Câmeras IP, analógicas e Wi-Fi, do apartamento ao galpão.</div></div>
+      <div class="solucao-card tilt-card g-fade"><span class="solucao-icon">📱</span><div class="solucao-titulo">Acesso pelo celular</div><div class="solucao-desc">Veja as imagens ao vivo e as gravações de onde estiver.</div></div>
+      <div class="solucao-card tilt-card g-fade"><span class="solucao-icon">🚨</span><div class="solucao-titulo">Alarme e automação</div><div class="solucao-desc">Sensores, alarme e automação integrados à segurança do local.</div></div>
+      <div class="solucao-card tilt-card g-fade"><span class="solucao-icon">🔧</span><div class="solucao-titulo">Manutenção</div><div class="solucao-desc">Revisão e conserto de sistemas já instalados: câmeras, gravador, fontes e cabeamento.</div></div>
+    </div>
+  </div>
+</section>
+
 <!-- SOBRE -->
 <section id="sobre">
   <div class="bg-grid"></div>
@@ -571,13 +589,13 @@ footer{background:var(--bg2);border-top:1px solid rgba(0,170,255,.06);padding:2.
     <div class="sobre-grid">
       <div class="g-fade-left">
         <div class="sobre-text">
-          <p>Somos uma empresa de <span class="sobre-highlight">tecnologia e segurança eletrônica</span> baseada no Rio de Janeiro, com foco no desenvolvimento de sistemas digitais e soluções de software para pequenos e médios negócios.</p>
-          <p>Atuamos na interseção entre tecnologia e o setor de segurança eletrônica — desenvolvendo ferramentas que automatizam processos, geram propostas comerciais, controlam agendamentos e integram equipes. Nossa especialidade está no <span class="sobre-highlight">lado digital</span>: sistemas, apps e automações que fazem o negócio funcionar melhor.</p>
+          <p>Somos uma empresa de <span class="sobre-highlight">tecnologia e segurança eletrônica</span> baseada no Rio de Janeiro, com foco em CFTV: projeto, instalação e manutenção de sistemas de câmeras.</p>
+          <p>Também desenvolvemos <span class="sobre-highlight">sites, sistemas e apps</span> — ferramentas que automatizam processos, geram propostas comerciais, controlam agendamentos e integram equipes.</p>
           <p>Cada projeto entregue vira aprendizado — e os melhores viram produtos disponíveis para o mercado, como o PropostaSmart, o BarberOS e o SorteiaAi.</p>
         </div>
         <div class="sobre-founder">
           <div class="sobre-founder-role">CPZ Digital · Rio de Janeiro, RJ</div>
-          <div class="sobre-founder-bio">Responsável por todo o ciclo — do levantamento de requisitos ao deploy em produção. Desenvolvimento full-stack, automações e infraestrutura em nuvem. CNPJ: 58.589.970/0001-54</div>
+          <div class="sobre-founder-bio">Responsável por todo o ciclo — do levantamento de requisitos ao deploy em produção. Segurança eletrônica, desenvolvimento full-stack e automações. CNPJ: 58.589.970/0001-54</div>
         </div>
       </div>
       <div class="sobre-cards g-fade-right">
@@ -623,8 +641,8 @@ footer{background:var(--bg2);border-top:1px solid rgba(0,170,255,.06);padding:2.
 <section id="solucoes">
   <div class="bg-grid"></div>
   <div class="container">
-    <div class="section-label g-fade">O que fazemos</div>
-    <h2 class="section-title g-fade">Soluções digitais para o seu negócio</h2>
+    <div class="section-label g-fade">Também fazemos</div>
+    <h2 class="section-title g-fade">Sites, sistemas e apps</h2>
     <p class="section-desc g-fade">De apps PWA a sistemas de gestão completos — com foco em velocidade, usabilidade e resultado real.</p>
     <div class="solucoes-grid">
       <div class="solucao-card tilt-card g-fade"><span class="solucao-icon">⚙️</span><div class="solucao-titulo">Sistemas sob medida</div><div class="solucao-desc">Gestão, agendamento, orçamentos, financeiro e relatórios adaptados ao fluxo real do seu negócio.</div></div>
@@ -886,8 +904,8 @@ footer{background:var(--bg2);border-top:1px solid rgba(0,170,255,.06);padding:2.
     <div class="contato-inner">
       <div class="section-label g-fade">Contato</div>
       <h2 class="section-title g-fade">Conte o que você precisa</h2>
-      <p class="section-desc g-fade">Site, sistema, app ou automação: descreva a ideia em poucas linhas e receba um orçamento sem compromisso, com escopo e prazo combinados antes de começar.</p>
-<a href="mailto:contato@cpzdigital.com.br?subject=Or%C3%A7amento%20de%20projeto&body=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento.%0A%0AO%20que%20preciso%3A%20%0APrazo%20desejado%3A%20" class="btn btn-primary g-fade" style="font-size:1rem;padding:.9rem 2.25rem;">
+      <p class="section-desc g-fade">Câmeras, alarme, site ou app: descreva o que precisa em poucas linhas e receba um orçamento sem compromisso, com escopo e prazo combinados antes de começar.</p>
+<a href="mailto:contato@cpzdigital.com.br?subject=Or%C3%A7amento&body=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento.%0A%0AO%20que%20preciso%3A%20%0APrazo%20desejado%3A%20" class="btn btn-primary g-fade" style="font-size:1rem;padding:.9rem 2.25rem;">
         Pedir orçamento por e-mail →
       </a>
     </div>
@@ -898,7 +916,7 @@ footer{background:var(--bg2);border-top:1px solid rgba(0,170,255,.06);padding:2.
 <footer>
   <div class="footer-logo">CPZ Digital</div>
   <div class="footer-links">
-    <a href="#sobre">Sobre</a><a href="#fluxo">Fluxo</a><a href="#solucoes">Soluções</a>
+    <a href="#cftv">CFTV</a><a href="#sobre">Sobre</a><a href="#fluxo">Fluxo</a><a href="#solucoes">Soluções</a>
     <a href="#entregas">Projetos</a><a href="#produtos">Produtos</a><a href="#contato">Contato</a>
     <a href="https://propostasmart.cpzdigital.com.br/privacy.html" target="_blank" rel="noopener">Privacidade</a>
   </div>
